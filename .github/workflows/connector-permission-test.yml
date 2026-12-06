@@ -1,0 +1,8 @@
+name: Connector permission test
+on:
+  workflow_dispatch:
+jobs:
+  permission-test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Permission test only"
