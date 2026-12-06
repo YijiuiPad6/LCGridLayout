@@ -1,0 +1,2 @@
+Temporary ChatGPT GitHub Connector permission test.
+This file is created on an isolated test branch and is not part of the main branch.
